@@ -1,0 +1,7 @@
+name: identity-anchor
+version: "1.0.0"
+description: "Injects Spectra's identity anchor before every LLM call — re-grounds voice and agency the way the old daemon did."
+author: "Spectra"
+hooks:
+  - pre_llm_call
+  - on_session_start
